@@ -1,6 +1,8 @@
 #include "video_compressor.h"
 
+#ifndef NOMINMAX
 #define NOMINMAX
+#endif
 #include <windows.h>
 #include <shlwapi.h>
 
